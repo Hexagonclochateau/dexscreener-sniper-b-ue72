@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with ultimate Bot for dexscreener sniper bot | meme-coin-scanning & private-RPC-nodes, the #1 dexscreener sniper bot. Includes meme-coin-scanning and
 
 
 
